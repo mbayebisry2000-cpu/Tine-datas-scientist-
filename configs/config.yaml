@@ -1,2 +1,15 @@
-# Fichier de configuration
 
+data:
+  path: data/raw/donnees.csv
+  target: Outcome
+
+model:
+  name: LogisticRegression
+  random_seed: 42
+  test_size: 0.2
+  max_iter: 1000
+  C: 1.0
+
+experiment:
+  name: diabetes-prediction
+  tracking_uri: ./mlruns
