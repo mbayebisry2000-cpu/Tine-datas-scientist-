@@ -8,3 +8,8 @@ dependencies = [
     "shap",
     "numpy",
 ]
+
+[dependency-groups]
+dev = [
+    "dvc>=3.67.1",
+]
