@@ -38,7 +38,7 @@ echo "-> Dossier de résultats créé : $RESULTS_DIR"
 
 # Lancement du script Python (qui se trouve dans src/train.py)
 echo "-> Lancement de l'entraînement du modèle..."
-python src/train.py --model "$MODEL_NAME" --data "$DATA_PATH" --seed "$RANDOM_SEED" --output "$RESULTS_DIR"
+uv run python src/train.py --model "$MODEL_NAME" --data "$DATA_PATH" --seed "$RANDOM_SEED" --output "$RESULTS_DIR"
 
 echo "======================================================"
 echo " Succès ! Les résultats sont sauvegardés dans $RESULTS_DIR"

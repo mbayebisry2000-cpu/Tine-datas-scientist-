@@ -8,8 +8,8 @@ model:
   random_seed: 42
   test_size: 0.2
   max_iter: 1000
-  C: 1.0
+  C: 10.0
 
 experiment:
   name: diabetes-prediction
-  tracking_uri: ./mlruns
+  tracking_uri: sqlite:///mlflow.db

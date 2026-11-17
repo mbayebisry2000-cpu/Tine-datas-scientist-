@@ -7,9 +7,13 @@ dependencies = [
     "scikit-learn",
     "shap",
     "numpy",
+    "mlflow>=3.18.0",
+    "pyyaml>=6.0.3",
 ]
 
 [dependency-groups]
 dev = [
     "dvc>=3.67.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.5",
 ]
