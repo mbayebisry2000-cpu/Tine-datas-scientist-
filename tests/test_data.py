@@ -2,6 +2,7 @@ from pathlib import Path
 
 import pandas as pd
 
+
 def test_dataset_loading():
     data_path = Path("data/raw/donnees.csv")
     assert data_path.exists()

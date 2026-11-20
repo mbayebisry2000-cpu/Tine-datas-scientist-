@@ -1,6 +1,8 @@
+from pathlib import Path
+
 import joblib
 import pandas as pd
-from pathlib import Path
+
 
 def test_prediction_output():
     model_path = Path("results/experiments/LogisticRegression_seed42/diabetes_model.joblib")
