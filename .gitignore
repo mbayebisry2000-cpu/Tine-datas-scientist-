@@ -5,3 +5,5 @@ mlflow.db
 mlruns/
 results/
 *.save
+/models/model.joblib/
+*.save.*
